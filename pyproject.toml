@@ -10,7 +10,7 @@ requires-python = ">=3.7"
 
 authors = [{ name = "arcctgx", email = "arcctgx@o2.pl" }]
 
-description = "Application for verifying ripped audio files using AccurateRip database."
+description = "Application for verifying CD rips using AccurateRip database."
 readme = { file = "README.md", content-type = "text/markdown" }
 license = { text = "GPLv3" }
 
